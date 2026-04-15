@@ -1,0 +1,1 @@
+The download link for the Fashion vector dataset is as follows: https://pan.baidu.com/s/1hCrt-GS1lA_qh_DAcCSdSA?pwd=faji

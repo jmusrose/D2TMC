@@ -1,0 +1,1 @@
+The **TMC and ETMC code** are in [GitHub - Han-Zongbo/TMC: The project page of paper: Trusted Multi-View Classification [ICLR'2021 paper\] · GitHub](https://github.com/Han-Zongbo/TMC)
